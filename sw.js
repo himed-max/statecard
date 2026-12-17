@@ -1,5 +1,5 @@
 // ایالت‌نما – کار بدون اینترنت + به‌روزرسانی خودکار وقتی اینترنت هست
-const CACHE = 'statecard-0398b09c99';
+const CACHE = 'statecard-2f475721fb';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
